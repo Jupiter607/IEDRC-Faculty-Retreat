@@ -1,10 +1,10 @@
-# AI as Your Curriculum Partner — IEDRC Faculty Retreat
+# AI as Your Curriculum Partner — IEDRC AI University
 
-A self-paced, single-file interactive workshop site for the **Inland Empire / Desert Regional Consortium (IEDRC)** Faculty Retreat.
+A self-paced, single-file interactive workshop site for the **Inland Empire / Desert Regional Consortium (IEDRC)** AI University.
 
 **Topic:** Using AI tools (ChatGPT, Claude, Gemini) to draft Course Outlines of Record (CORs), generate Student Learning Outcomes (SLOs) from labor market data, and build assessments and rubrics — without sacrificing accreditation rigor.
 
-**Live site:** [iedrc-faculty-retreat.vercel.app](https://iedrc-faculty-retreat.vercel.app)
+**Live site:** [iedrc-ai-university.vercel.app](https://iedrc-ai-university.vercel.app)
 
 ---
 
@@ -96,7 +96,7 @@ All content is in `index.html`. Key spots to edit:
 
 | What to change | Where to find it |
 |---|---|
-| Event name / date | Search for `IEDRC Faculty Retreat` and `Spring 2026` |
+| Event name / date | Search for `IEDRC AI University` and `December 7, 2026` |
 | Brand colors | Search for `:root {` near the top of the `<style>` block |
 | Hero title / subtitle | Search for `AI as Your` in the `<section class="hero">` block |
 | Module content / steps | Search for `Module 01`, `Module 02`, etc. |

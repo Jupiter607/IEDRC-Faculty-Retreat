@@ -1,6 +1,6 @@
 # Workshop Practice Data
 
-These are downloadable text files that let any participant complete every module — even if they don't have an existing COR, an O*NET account, or an SLO list of their own to bring to the retreat.
+These are downloadable text files that let any participant complete every module — even if they don't have an existing COR, an O*NET account, or an SLO list of their own to bring to AI University.
 
 Every file is plain `.txt` so it opens cleanly on any phone, laptop, or tablet, and pastes directly into any AI tool.
 

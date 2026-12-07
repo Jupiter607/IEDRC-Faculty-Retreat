@@ -1,6 +1,6 @@
 ================================================================
   MODULE 4 — SAMPLE STUDENT LEARNING OUTCOMES
-  Practice file for the IEDRC Faculty Retreat
+  Practice file for the IEDRC AI University
 ================================================================
 
 If you don't have an SLO ready from one of your existing

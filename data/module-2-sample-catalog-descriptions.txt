@@ -1,6 +1,6 @@
 ================================================================
   MODULE 2 — SAMPLE OUTDATED CATALOG DESCRIPTIONS
-  Practice file for the IEDRC Faculty Retreat
+  Practice file for the IEDRC AI University
 ================================================================
 
 These are FOUR fictional but realistic catalog descriptions that

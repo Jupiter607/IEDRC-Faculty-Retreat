@@ -1,6 +1,6 @@
 ================================================================
   MODULE 1 — STARTER SYSTEM PROMPT + TEST QUESTIONS
-  Practice file for the IEDRC Faculty Retreat
+  Practice file for the IEDRC AI University
 ================================================================
 
 This file gives you (1) the starter system prompt as a clean,

@@ -1,6 +1,6 @@
 ================================================================
   MODULE 3 — O*NET TASK EXPORTS (4 OCCUPATIONS)
-  Practice file for the IEDRC Faculty Retreat
+  Practice file for the IEDRC AI University
 
   Source: U.S. Department of Labor / Employment and Training
   Administration · O*NET 28.3 Database (public domain)

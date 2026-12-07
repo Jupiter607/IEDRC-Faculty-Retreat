@@ -1549,6 +1549,9 @@
       h1, h2, h3 { page-break-after: avoid; }
       .practice-banner-pill { border: 1px solid #333; padding: 4px 8px; }
     }
+    a.path-card { color: inherit; text-decoration: none; }
+    a.path-card:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
+    .module-card[id] { scroll-margin-top: 6rem; }
   </style>
 <style>
 @font-face{font-family:'Syne';src:url('/fonts/syne/Syne[wght].ttf') format('truetype');font-weight:400 800;font-style:normal;font-display:swap;}
@@ -1655,7 +1658,7 @@
   <p class="hero-sub">Stop spending evenings rewriting <span class="jargon" data-tip="Course Outline of Record — the official catalog document that defines a course's description, objectives, content, and assessment methods. Required by ACCJC for every credit course.">CORs</span>. Let AI draft, refresh, and align your course outlines, <span class="jargon" data-tip="Student Learning Outcomes — statements that describe what students will know or be able to do upon completing a course. Must be measurable and assessed.">SLOs</span>, and rubrics while you steer the expertise. No prior AI experience needed.</p>
   <div class="hero-chips">
     <div class="chip"><span class="pip" style="background:var(--orange)"></span> Self-paced · ~75 min</div>
-    <div class="chip"><span class="pip" style="background:var(--orange-light)"></span> ChatGPT or Claude or Gemini</div>
+    <div class="chip"><span class="pip" style="background:var(--orange-light)"></span> ChatGPT, Microsoft Copilot, Claude, or Gemini</div>
     <div class="chip"><span class="pip" style="background:var(--cyan)"></span> Faculty</div>
     <div class="chip"><span class="pip" style="background:var(--sky)"></span> Health · Business · Construction · ICT</div>
   </div>
@@ -1693,6 +1696,11 @@
         <strong>ChatGPT</strong>
         <span>Free account — GPT-4o recommended for curriculum work</span>
       </div>
+      <span class="resource-arrow" aria-hidden="true">&rarr;</span>
+    </a>
+    <a href="https://copilot.microsoft.com/" target="_blank" rel="noopener" class="resource-card reveal">
+      <div class="resource-icon" aria-hidden="true">MS</div>
+      <div class="resource-info"><strong>Microsoft Copilot</strong><span>Start a chat and paste a workshop prompt.</span></div>
       <span class="resource-arrow" aria-hidden="true">&rarr;</span>
     </a>
     <a href="https://claude.ai" target="_blank" rel="noopener" class="resource-card reveal">
@@ -1747,34 +1755,34 @@
   </div>
   <div class="info-banner reveal">
     <div class="info-banner-icon">💡</div>
-    <div><strong>How to use this site:</strong> Click <em>"Try It"</em> on any module card to expand step-by-step instructions with a ready-to-copy prompt. All prompts include <strong>[PLACEHOLDERS IN BRACKETS]</strong> — swap them for your actual course details before sending to the AI.</div>
+    <div><strong>How to use this site:</strong> Select a module below to open step-by-step instructions and a ready-to-copy prompt. All prompts include <strong>[PLACEHOLDERS IN BRACKETS]</strong> — swap them for your actual course details before sending to the AI.</div>
   </div>
   <div class="path-grid">
-    <div class="path-card reveal">
+    <a class="path-card reveal" href="#module-1">
       <h3>AI as Curriculum Partner</h3>
       <p>What AI does well, what it gets wrong, and how to set it up for curriculum work.</p>
       <div class="path-time">~10 min</div>
-    </div>
-    <div class="path-card reveal">
+    </a>
+    <a class="path-card reveal" href="#module-2">
       <h3>Course Outlines of Record</h3>
       <p>Draft and refresh catalog descriptions, course objectives, and content outlines.</p>
       <div class="path-time">~15 min</div>
-    </div>
-    <div class="path-card reveal">
+    </a>
+    <a class="path-card reveal" href="#module-3">
       <h3>SLOs + Labor Market</h3>
       <p>Generate measurable SLOs mapped directly to O*NET occupation data.</p>
       <div class="path-time">~15 min</div>
-    </div>
-    <div class="path-card reveal">
+    </a>
+    <a class="path-card reveal" href="#module-4">
       <h3>Assessments &amp; Rubrics</h3>
       <p>Build authentic assessments and 4-level rubrics in minutes, not hours.</p>
       <div class="path-time">~15 min</div>
-    </div>
-    <div class="path-card reveal">
+    </a>
+    <a class="path-card reveal" href="#module-5">
       <h3>Verify AI Output</h3>
       <p>Spot hallucinations, check accreditation language, and submit with confidence.</p>
       <div class="path-time">~10 min</div>
-    </div>
+    </a>
   </div>
 </section>
 
@@ -1788,7 +1796,7 @@
   <div class="modules-grid">
 
     <!-- MODULE 1 -->
-    <div class="module-card reveal">
+    <div class="module-card reveal" id="module-1" tabindex="-1">
       <div class="card-accent" style="background:linear-gradient(90deg,#C05B28,#F06937);"></div>
       <div class="card-body">
         <div class="card-meta"><span class="card-num">Module 01</span><span class="card-audience aud-all">Everyone</span></div>
@@ -1797,7 +1805,7 @@
         <div class="card-capability" style="background:rgba(192,91,40,0.14);color:#f0a070;" data-tip="You tell the AI who it is, what it knows, and how to behave before you ask it anything. This 'system prompt' or 'context setting' dramatically improves curriculum output quality.">Context-Setting Prompts</div>
         <button type="button" class="card-toggle" aria-expanded="false" onclick="toggleSteps(this)"><span>Try It</span> <span class="arrow">↓</span></button>
         <div class="card-steps">
-          <div class="step-item"><div class="step-badge">1</div><div>Open ChatGPT, Claude, or Google AI Studio. Start a new chat. Before asking anything, set the scene — this is called a <span class="jargon" data-tip="A system prompt (or context-setter) is a paragraph you write before your first question that tells the AI its role, audience, and rules. Think of it as the AI's job description.">system prompt</span>.</div></div>
+          <div class="step-item"><div class="step-badge">1</div><div>Open ChatGPT, Microsoft Copilot, Claude, or Google AI Studio. Start a new chat. Before asking anything, set the scene — this is called a <span class="jargon" data-tip="A system prompt (or context-setter) is a paragraph you write before your first question that tells the AI its role, audience, and rules. Think of it as the AI's job description.">system prompt</span>.</div></div>
           <div class="step-item"><div class="step-badge">2</div><div>Copy the starter prompt below and paste it as your very first message. This "trains" the AI's behavior for the rest of the conversation.</div></div>
           <div class="step-item"><div class="step-badge">3</div><div>Try asking: <em>"What are the biggest risks of using AI for curriculum development at a California community college?"</em> — see how the AI's self-awareness shapes its answer.</div></div>
           <div class="step-item"><div class="step-badge">4</div><div>Read the response critically. Does the AI cite specific accreditation standards correctly? If not — that's the lesson. AI knows patterns; you know your institution.</div></div>
@@ -1832,7 +1840,7 @@ If you are asked to generate text that will go directly into a COR, remind me to
     </div>
 
     <!-- MODULE 2 -->
-    <div class="module-card reveal">
+    <div class="module-card reveal" id="module-2" tabindex="-1">
       <div class="card-accent" style="background:linear-gradient(90deg,#F06937,#F18A2D);"></div>
       <div class="card-body">
         <div class="card-meta"><span class="card-num">Module 02</span><span class="card-audience aud-faculty">Faculty</span></div>
@@ -1884,7 +1892,7 @@ Provide the revised description, then list 3 specific changes you made and why.<
     </div>
 
     <!-- MODULE 3 -->
-    <div class="module-card reveal">
+    <div class="module-card reveal" id="module-3" tabindex="-1">
       <div class="card-accent" style="background:linear-gradient(90deg,#1A2C57,#4C5E89);"></div>
       <div class="card-body">
         <div class="card-meta"><span class="card-num">Module 03</span><span class="card-audience aud-faculty">Faculty</span></div>
@@ -1942,7 +1950,7 @@ After the SLOs, provide a mapping table:
     </div>
 
     <!-- MODULE 4 -->
-    <div class="module-card reveal">
+    <div class="module-card reveal" id="module-4" tabindex="-1">
       <div class="card-accent" style="background:linear-gradient(90deg,#0669A7,#00B1D9);"></div>
       <div class="card-body">
         <div class="card-meta"><span class="card-num">Module 04</span><span class="card-audience aud-faculty">Faculty</span></div>
@@ -1999,7 +2007,7 @@ For each criterion, identify which part of the SLO it measures.</pre>
     </div>
 
     <!-- MODULE 5 -->
-    <div class="module-card reveal">
+    <div class="module-card reveal" id="module-5" tabindex="-1">
       <div class="card-accent" style="background:linear-gradient(90deg,#389BD9,#00B1D9);"></div>
       <div class="card-body">
         <div class="card-meta"><span class="card-num">Module 05</span><span class="card-audience aud-all">Everyone</span></div>
@@ -2083,7 +2091,7 @@ Format as a checklist with ✓ or ⚠ for each item.</pre>
         <div class="prompt-desc">Generate a complete set of course objectives for a clinical skills or patient care course, aligned to healthcare competency frameworks.</div>
         <button type="button" class="prompt-toggle" aria-expanded="false" onclick="togglePrompt(this)"><span>View Prompt</span> <span class="arrow">↓</span></button>
         <div class="prompt-content">
-          <div class="prompt-how">Paste into ChatGPT/Claude after your system prompt. Replace all <strong>[BRACKETS]</strong> with your course specifics.</div>
+          <div class="prompt-how">Paste into your AI tool after your system prompt. Replace all <strong>[BRACKETS]</strong> with your course specifics.</div>
           <div class="sample-header">
             <span class="sample-label">Prompt</span>
             <button type="button" class="copy-btn" onclick="copyText(this)">Copy</button>
@@ -2637,7 +2645,7 @@ Format as clean, printable forms.</pre>
   <div class="checklist-grid" id="checklistGrid">
     <div class="check-row reveal" tabindex="0" role="checkbox" aria-checked="false" onclick="toggleCheck(this)" onkeydown="handleCheckKey(event, this)">
       <div class="check-box"></div>
-      <div class="check-text"><strong>Set up an AI tool account</strong><span>ChatGPT, Claude, or Google AI Studio — all have free tiers</span></div>
+      <div class="check-text"><strong>Set up an AI tool account</strong><span>ChatGPT, Microsoft Copilot, Claude, or Google AI Studio</span></div>
     </div>
     <div class="check-row reveal" tabindex="0" role="checkbox" aria-checked="false" onclick="toggleCheck(this)" onkeydown="handleCheckKey(event, this)">
       <div class="check-box"></div>
@@ -2768,7 +2776,22 @@ Format as clean, printable forms.</pre>
   }
 
   /* ---------- Card expand (modules + prompts) ---------- */
-  function toggleSteps(btn) {
+  function openLinkedModule(hash) {
+    if (!/^#module-[1-5]$/.test(hash)) return;
+    const card = document.getElementById(hash.slice(1));
+    const button = card.querySelector('.card-toggle');
+    if (button.getAttribute('aria-expanded') !== 'true') toggleSteps(button, false);
+    card.focus({ preventScroll: true });
+    card.scrollIntoView({ block: 'start' });
+  }
+  document.querySelector('.path-grid').addEventListener('click', event => {
+    const link = event.target.closest('a.path-card');
+    if (link && link.hash === location.hash && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) openLinkedModule(link.hash);
+  });
+  window.addEventListener('hashchange', () => openLinkedModule(location.hash));
+  openLinkedModule(location.hash);
+
+  function toggleSteps(btn, scroll = true) {
     const card = btn.closest('.module-card');
     const steps = btn.nextElementSibling;
     const isOpen = steps.classList.contains('open');
@@ -2790,7 +2813,7 @@ Format as clean, printable forms.</pre>
       btn.setAttribute('aria-expanded', 'true');
       btn.querySelector('span.arrow').textContent = '↑';
       btn.querySelector('span:first-child').textContent = 'Close';
-      setTimeout(() => card.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 50);
+      if (scroll) setTimeout(() => card.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 50);
     }
   }
 
